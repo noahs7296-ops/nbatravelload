@@ -1,2 +1,2 @@
 # nbatravelload
-Building something to measure how travel affects NBA teams
+To explore data, go to https://noahs7296-ops.github.io/nbatravelload/
